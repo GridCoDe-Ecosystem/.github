@@ -1,11 +1,12 @@
-# GridCoDe  
+# GridCoDe
+
 ## Gridnet COre DEcentralized Ecosystem
 
 **GridCoDe** is an independent, community-led ecosystem framework built on top of **Gridnet OS**.
 
-It explores how decentralized identity, grid-based participation, vault-backed contracts, reputation systems, and UI-driven marketplaces can be composed into a coherent, modular ecosystem — without modifying Gridnet’s core consensus or protocol layer.
+It explores how decentralized identity, grid-based participation, vault-backed contracts, reputation systems, and UI-driven marketplaces can be structured into a deterministic coordination system.
 
-GridCoDe operates entirely at the **application and economic layer**, leveraging Gridnet’s state-machine capabilities to prototype decentralized commerce, coordination, and governance models in a structured, responsibility-aware manner.
+GridCoDe operates entirely at the **application and economic layer**, leveraging Gridnet’s state-machine capabilities to prototype decentralized coordination models without modifying the underlying protocol.
 
 ---
 
@@ -15,12 +16,12 @@ GridCoDe is designed as an **ecosystem layer**, not a protocol replacement.
 
 Its focus includes:
 
-- Identity-first participation models  
-- Grid-structured economic and service coordination  
-- Vault-backed execution flows  
-- Reputation-aware interaction patterns  
-- UI-driven decentralized marketplaces  
-- Modular, contract-defined roles and permissions  
+* Identity-first participation models
+* Grid-structured economic and service coordination
+* Vault-backed execution flows
+* Reputation-aware interaction patterns
+* UI-driven decentralized marketplaces
+* Modular, contract-defined roles and permissions
 
 All experimentation occurs **above** Gridnet OS, preserving separation between consensus, execution, and application logic.
 
@@ -34,24 +35,68 @@ It is an independent initiative intended to complement Gridnet OS through respon
 
 ---
 
+## Repository Structure
+
+### 🔹 Core Protocol & Implementation
+
+https://github.com/GridCoDe-Ecosystem/gridcode
+
+Contains:
+
+* Store v1 implementation (reference domain)
+* Deterministic Vault engine (FSM-based)
+* Gridnet adapter layer
+* MDCR-controlled specifications (`/docs`)
+* Full documentation set
+
+---
+
+### 🔹 Overview
+
+https://github.com/GridCoDe-Ecosystem/gridcode-overview
+
+High-level introduction to GridCoDe architecture, concepts, and system design.
+
+---
+
+## Whitepaper
+
+**GridCoDe: A Deterministic Coordination Substrate (v4.0)**
+https://github.com/GridCoDe-Ecosystem/gridcode/blob/main/docs/whitepaper/gridcode-coordination-model-v4.0.md
+
+> This document provides the full system-level architectural definition.
+> Implementation follows the MDCR-controlled specifications in `/docs`.
+
+---
+
 ## Repository Policy
 
-This organization hosts **public-safe materials only**, including:
+This organization hosts:
 
-- high-level ecosystem overviews  
-- UI and UX prototypes  
-- conceptual references  
+* protocol specifications (MDCR-controlled)
+* implementation modules (Store v1 and future domains)
+* architectural documentation and whitepapers
 
-Core specifications, execution logic, and economic models are maintained privately and shared selectively.
+All materials are structured to maintain a clear separation between:
 
----
-
-## Status
-
-GridCoDe is actively evolving.
-
-This organization reflects architectural intent and interface experimentation — not a production deployment.
+* **Specification (MDCR-controlled docs)**
+* **Implementation (engine, adapter, dApp)**
+* **Conceptual architecture (whitepaper)**
 
 ---
 
-*GridCoDe explores what a core decentralized ecosystem can look like when built responsibly on top of a capable decentralized operating system.*
+## Current Status
+
+**Store v1 (Engine 1 of 14)**
+
+* Engine: complete and deterministic
+* Adversarial testing: 22/22 passing
+* UI: Gridnet-compliant shell
+* Integration: pending Gridnet runtime wiring
+
+---
+
+## Maintainer
+
+**GridCoDe-Ecosystem**
+
